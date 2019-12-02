@@ -10,66 +10,66 @@ Terminale ----> Interprete comandi, interni o esterni
 
 ****Esercizio 1****
 
-utente@utente ~ $ echo 'nome=Stas' >> script.sh
+`utente@utente ~ $ echo 'nome=Stas' >> script.sh`
 
-utente@utente ~ $ cat script.sh<C/9>
+`utente@utente ~ $ cat script.sh<C/9>`
 
-nome=Stas
+`nome=Stas`
 
-utente@utente ~ $ ls
+`utente@utente ~ $ ls`
 
 Documenti GlassFish_Server Immagini Modelli Musica NetBeansProjects Ocsinventory-Unix-Agent-2.3 pt Pubblici Scaricati script.sh Scrivania Video
 
-utente@utente ~ $ echo 'nato_a=Torino' >> script.sh
+`utente@utente ~ $ echo 'nato_a=Torino' >> script.sh`
 
-utente@utente ~ $ cat script.sh
+`utente@utente ~ $ cat script.sh`
 
-nome=Stas
+`nome=Stas`
 
-nato_a=Torino
+`nato_a=Torino`
 
-utente@utente ~ $ echo 'echo "Il mio nome: $nome"' >> script.sh
+`utente@utente ~ $ echo 'echo "Il mio nome: $nome"' >> script.sh`
 
-utente@utente ~ $ cat script.sh
+`utente@utente ~ $ cat script.sh`
 
-nome=Stas
+`nome=Stas`
 
-nato_a=Torino
+`nato_a=Torino`
 
-echo "Il mio nome: $nome"
+`echo "Il mio nome: $nome"`
 
-utente@utente ~ $ echo 'echo "Sono nato a $nato_a"' >> script.sh
+`utente@utente ~ $ echo 'echo "Sono nato a $nato_a"' >> script.sh`
 
-utente@utente ~ $ cat script.sh
+`utente@utente ~ $ cat script.sh`
 
-nome=Stas
+`nome=Stas`
 
-nato_a=Torino
+`nato_a=Torino`
 
-echo "Il mio nome: $nome"
+`echo "Il mio nome: $nome"`
 
-echo "Sono nato a $nato_a"
+`echo "Sono nato a $nato_a"`
 
-utente@utente ~ $
+`utente@utente ~ $`
 
 ****CICLO/LOOP****
 
-for nome (in parole);do..(comando/i)...;done
+`for nome (in parole);do..(comando/i)...;done`
 
 ****ES****
 
 ****1)****for nome in Bianchi Rossi Verdi
 
-do
+`do`
 
-echo $nome
+`echo $nome`
 
-done
+`done`
 
-****2)****for nome in "Mario Bianchi" "Roberto Rossi" "Veronica Verdi"
+`****2)****for nome in "Mario Bianchi" "Roberto Rossi" "Veronica Verdi"`
 
-do
+`do`
 
-echo $nome
+`echo $nome`
 
-done
+`done`
