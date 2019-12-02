@@ -12,7 +12,7 @@ Terminale ----> Interprete comandi, interni o esterni
 
 utente@utente ~ $ echo 'nome=Stas' >> script.sh
 
-<C/9>utente@utente ~ $ cat script.sh<C/9>
+utente@utente ~ $ cat script.sh<C/9>
 
 nome=Stas
 
