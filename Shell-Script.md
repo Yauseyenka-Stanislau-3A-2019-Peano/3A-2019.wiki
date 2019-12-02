@@ -1,6 +1,6 @@
 
 
-Shell Script:
+****Shell Script:****
 
 Terminale ----> Interprete comandi, interni o esterni
 
@@ -8,13 +8,13 @@ Terminale ----> Interprete comandi, interni o esterni
     source nome.sh: esegue file .sh(script)
     $"variabile": lettura di ciò che è contenuto dentro la variabile
 
-Esercizio 1
+****Esercizio 1****
 
-utente@utente ~ $ echo 'nome=Domenico' >> script.sh
+utente@utente ~ $ echo 'nome=Stas' >> script.sh
 
-utente@utente ~ $ cat script.sh
+<C/9>utente@utente ~ $ cat script.sh<C/9>
 
-nome=Domenico
+nome=Stas
 
 utente@utente ~ $ ls
 
@@ -24,7 +24,7 @@ utente@utente ~ $ echo 'nato_a=Torino' >> script.sh
 
 utente@utente ~ $ cat script.sh
 
-nome=Domenico
+nome=Stas
 
 nato_a=Torino
 
@@ -32,7 +32,7 @@ utente@utente ~ $ echo 'echo "Il mio nome: $nome"' >> script.sh
 
 utente@utente ~ $ cat script.sh
 
-nome=Domenico
+nome=Stas
 
 nato_a=Torino
 
@@ -42,7 +42,7 @@ utente@utente ~ $ echo 'echo "Sono nato a $nato_a"' >> script.sh
 
 utente@utente ~ $ cat script.sh
 
-nome=Domenico
+nome=Stas
 
 nato_a=Torino
 
@@ -52,13 +52,13 @@ echo "Sono nato a $nato_a"
 
 utente@utente ~ $
 
-CICLO/LOOP
+****CICLO/LOOP****
 
 for nome (in parole);do..(comando/i)...;done
 
-ES
+****ES****
 
-1)for nome in Bianchi Rossi Verdi
+****1)****for nome in Bianchi Rossi Verdi
 
 do
 
@@ -66,7 +66,7 @@ echo $nome
 
 done
 
-2)for nome in "Mario Bianchi" "Roberto Rossi" "Veronica Verdi"
+****2)****for nome in "Mario Bianchi" "Roberto Rossi" "Veronica Verdi"
 
 do
 
