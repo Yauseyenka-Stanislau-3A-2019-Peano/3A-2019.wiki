@@ -76,3 +76,18 @@ linguaggio di programmazione Linux, tramite il terminale(interprete dei comandi)
 ****2 tipi di comandi****
 
 -comandi esterni(fatti da noi) -comandi interni(già presenti)
+
+****figlet****
+
+scrivere con caratteri giganti
+
+****ifconfig****
+
+mostra l'indirizzo IP
+
+****connessione server client****
+
+da server:
+       nc -l -p (numero stanza)
+da client:
+       nc (numero IP) (numero stanza)
