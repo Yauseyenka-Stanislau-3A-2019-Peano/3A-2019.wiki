@@ -89,5 +89,6 @@ mostra l'indirizzo IP
 
 da server:
        nc -l -p (numero stanza)
+
 da client:
        nc (numero IP) (numero stanza)
