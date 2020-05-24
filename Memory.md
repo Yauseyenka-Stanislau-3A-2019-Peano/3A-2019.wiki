@@ -4,6 +4,7 @@ Prima si crea l'area di gioco, in cui andranno posizionate le carte e dopo si cr
 Quando due carte vengono cliccate si controlla che esse siano uguali e se non lo sono vengono coperte, se sono uguali vengono sostituite con un immagine vuota.
 
 **DEFINIZIONI e CODICE**
+
 _array_ = Un array (detto anche vettore o matrice) in informatica, indica una struttura dati complessa, statica e omogenea.
 Gli array, presenti praticamente in tutti i linguaggi di programmazione, sono ispirati alla nozione matematica di vettore (quando monodimensionali) o di matrice (nel caso di array bidimensionali). L'array è in genere classificato come un costruttore di tipo: esso consente di definire nuovi tipi di dati a partire da tipi preesistenti, attraverso l'aggregazione di diversi oggetti tutti di uno stesso tipo. Ciascun oggetto componente è individuato attraverso un indice intero, nel caso monodimensionale, o attraverso D indici interi nel caso D-dimensionale.
 
@@ -13,8 +14,8 @@ In questo programma sono stati utilizzati diversi e nuovi attributi come:
 
 * document.querySelector("#element") = Seleziona tutto il documento all'interno dell'elemento specificato
 * elemento.setAttribute = Imposta il valore di un attributo sull'elemento specificato
-* elemento.addEventListener = Imposta una funzione che verrà chiamata ogni volta che l'evento specificato verrà eseguito * 
-  elemento.removeEventListener = Rimuove un evento specificato precedentemente aggiunto
+* elemento.addEventListener = Imposta una funzione che verrà chiamata ogni volta che l'evento specificato verrà eseguito 
+* elemento.removeEventListener = Rimuove un evento specificato precedentemente aggiunto
 * elemento.push = Aggiunge uno o più elementi alla fine di un array
 * console.log("messaggio") = Scrive nella console il messaggio specificato, a cui si possono aggiungere variabile per 
   vederne il valore
