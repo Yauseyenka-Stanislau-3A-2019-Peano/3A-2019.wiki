@@ -12,10 +12,10 @@ _Oggetto_ =  in informatica ed in particolar modo nell'ambito della programmazio
 
 In questo programma sono stati utilizzati diversi e nuovi attributi come:
 
-* _document.querySelector("#element")_ = Seleziona tutto il documento all'interno dell'elemento specificato
-* _elemento.setAttribute_ = Imposta il valore di un attributo sull'elemento specificato
-* _elemento.addEventListener_ = Imposta una funzione che verrà chiamata ogni volta che l'evento specificato verrà eseguito 
-* _elemento.removeEventListener_ = Rimuove un evento specificato precedentemente aggiunto
-* _elemento.push_ = Aggiunge uno o più elementi alla fine di un array
-* _console.log("messaggio")_ = Scrive nella console il messaggio specificato, a cui si possono aggiungere variabile per 
+1.  _document.querySelector("#element")_ = Seleziona tutto il documento all'interno dell'elemento specificato
+2.  _elemento.setAttribute_ = Imposta il valore di un attributo sull'elemento specificato
+3.  _elemento.addEventListener_ = Imposta una funzione che verrà chiamata ogni volta che l'evento specificato verrà eseguito 
+4.  _elemento.removeEventListener_ = Rimuove un evento specificato precedentemente aggiunto
+5.  _elemento.push_ = Aggiunge uno o più elementi alla fine di un array
+6.  _console.log("messaggio")_ = Scrive nella console il messaggio specificato, a cui si possono aggiungere variabile per 
   vederne il valore
